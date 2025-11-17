@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checklist de Segurança do SO</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Checklist de Segurança do Sistema Operacional</h1>
+
+        <ul class="checklist">
+            <li>
+                <label>
+                    <input type="checkbox" onclick="updateCount()">
+                    1. Manter o sistema sempre atualizado
+                </label>
+            </li>
+
+            <li>
+                <label>
+                    <input type="checkbox" onclick="updateCount()">
+                    2. Usar software antivírus e antimalware confiáveis
+                </label>
+            </li>
+
+            <li>
+                <label>
+                    <input type="checkbox" onclick="updateCount()">
+                    3. Habilitar firewall do sistema
+                </label>
+            </li>
+
+            <li>
+                <label>
+                    <input type="checkbox" onclick="updateCount()">
+                    4. Configurar políticas de senha forte
+                </label>
+            </li>
+
+            <li>
+                <label>
+                    <input type="checkbox" onclick="updateCount()">
+                    5. Controlar permissões de usuários e aplicativos
+                </label>
+            </li>
+
+            <li>
+                <label>
+                    <input type="checkbox" onclick="updateCount()">
+                    6. Fazer backups regulares e testados
+                </label>
+            </li>
+        </ul>
+
+        <div class="status">
+            <p id="statusText">0 de 6 itens concluídos</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
